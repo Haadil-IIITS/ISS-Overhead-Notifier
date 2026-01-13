@@ -1,11 +1,3 @@
-## **Important Advice for GitHub**
-# Since your code contains your **Email** and **App Password**, please do **NOT** upload the code exactly as it is right now.
-
-# **Before you upload:**
-# 1.  Change your email variable to: `USER = "YOUR_EMAIL@gmail.com"`
-# 2.  Change your password variable to: `PASS = "YOUR_APP_PASSWORD"`
-# 3.  If you upload the real password by mistake, **revoke it immediately** in your Google Account settings.
-
 
 import requests
 import smtplib
@@ -14,8 +6,8 @@ import datetime as dt
 
 
 #usermail and pasword
-USER="moviebox1123@gmail.com"
-PASS="ojooyjuacjzzhtku"
+USER="YOUR_EMAIL@gmail.com"
+PASS="YOUR_APP_PASSWOR"
 
 
 #forming connection
